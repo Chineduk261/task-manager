@@ -1,7 +1,7 @@
 
 import { useState, useEffect, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { api, getUserId } from '../api/api';
+import { api, getUserId } from '../Api/api';
 
 // CLOUDINARY IMAGE OPTIMIZATION
 function getOptimizedUrl(url) {
