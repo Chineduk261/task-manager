@@ -5,7 +5,7 @@ async function createTaskController(req, res) {
     try {
         const { title, description, userId } = req.body;
 
-        console.log("UPLOADED FILE:", req.file);
+       // console.log("UPLOADED FILE:", req.file);
 
         const task = await taskService.createTask({
             title,
@@ -14,7 +14,7 @@ async function createTaskController(req, res) {
             userId
         });
 
-        console.log("SAVED IMAGE URL:", task.imageUrl);
+       // console.log("SAVED IMAGE URL:", task.imageUrl);
 
         res.status(201).json(task);
 
